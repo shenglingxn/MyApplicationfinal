@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:background="#fff"
+    android:layout_marginBottom="1dp">
+
+    <!-- 选择框 -->
+    <CheckBox
+        android:id="@+id/cb_cart_select"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="center_vertical"
+        android:padding="8dp"/>
+
+    <!-- 商品图片 -->
+    <ImageView
+        android:id="@+id/iv_cart_product"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:scaleType="centerCrop"
+        android:background="#f0f0f0"/>
+
+    <!-- 商品信息 -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="16dp"
+        android:layout_gravity="center_vertical">
+
+        <!-- 商品标题 -->
+        <TextView
+            android:id="@+id/tv_cart_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="商品标题"
+            android:textSize="16sp"
+            android:maxLines="1"
+            android:ellipsize="end"/>
+
+        <!-- 价格 -->
+        <TextView
+            android:id="@+id/tv_cart_price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¥0.00"
+            android:textSize="14sp"
+            android:textColor="#E91E63"
+            android:layout_marginTop="4dp"/>
+
+        <!-- 数量选择 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+
+            <TextView
+                android:id="@+id/btn_cart_decrease"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:gravity="center"
+                android:text="-"
+                android:textSize="16sp"
+                android:background="#f0f0f0"/>
+
+            <TextView
+                android:id="@+id/tv_cart_quantity"
+                android:layout_width="40dp"
+                android:layout_height="30dp"
+                android:gravity="center"
+                android:text="1"
+                android:textSize="14sp"/>
+
+            <TextView
+                android:id="@+id/btn_cart_increase"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:gravity="center"
+                android:text="+"
+                android:textSize="16sp"
+                android:background="#f0f0f0"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 删除按钮 -->
+    <TextView
+        android:id="@+id/btn_cart_delete"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="删除"
+        android:textSize="14sp"
+        android:textColor="#E91E63"
+        android:layout_gravity="center_vertical"
+        android:padding="8dp"/>
+
+</LinearLayout>

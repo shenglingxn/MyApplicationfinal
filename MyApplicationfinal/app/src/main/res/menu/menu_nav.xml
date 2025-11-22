@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 现有其他选项（如首页、订单、我的） -->
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="首页"/>
+
+    <!-- 新增购物车选项 -->
+    <item
+        android:id="@+id/nav_cart"
+        android:icon="@drawable/ic_launcher_foreground"
+    android:title="购物车"/>
+
+    <item
+        android:id="@+id/nav_order"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="订单"/>
+
+    <item
+        android:id="@+id/nav_me"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="我的"/>
+</menu>

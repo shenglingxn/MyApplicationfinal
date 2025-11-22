@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="categories">
+        <item>水果</item>
+        <item>蔬菜</item>
+        <item>肉类</item>
+        <item>海鲜</item>
+        <item>乳制品</item>
+        <item>熟食</item>
+        <item>粮油调味</item>
+        <item>休闲零食</item>
+    </string-array>
+</resources>

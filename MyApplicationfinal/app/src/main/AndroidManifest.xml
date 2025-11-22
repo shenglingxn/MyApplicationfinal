@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.myapplicationfinal">
+
+    <!-- 1. 网络权限 -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplicationFinal"
+        tools:targetApi="31"
+        android:usesCleartextTraffic="true">   <!-- 2. 允许 http -->
+
+        <!-- 3. 主入口 -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- 4. 商品详情页 -->
+        <activity android:name=".ProductDetailActivity"/>
+        <activity
+            android:name=".AddProductActivity"
+            android:label="上传商品" />
+        <activity android:name=".CartActivity"
+            android:label="购物车"/>
+        <!-- 注册团长团单管理页面 -->
+        <activity
+            android:name="com.example.myapplicationfinal.LeaderGroupsActivity"
+            android:exported="false" />
+
+        <!-- 注册团员管理页面 -->
+        <activity
+            android:name="com.example.myapplicationfinal.MemberManagementActivity"
+            android:exported="false" />
+
+        <!-- 新增：注册商品详情页Activity -->
+        <activity
+            android:name=".ui.ProductDetailActivity"
+        android:exported="false" />
+
+        <activity
+            android:name=".ui.CartActivity"
+            android:exported="false"/>
+
+    </application>
+
+</manifest>
